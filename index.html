@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Android 工程师 · 性能优化 · 客户端架构">
+<meta property="og:title" content="桑耀辉 · 简历">
+<meta property="og:description" content="Android 工程师 · 性能优化 · 客户端架构">
+<title>桑耀辉 · 简历</title>
+<style>
+:root{--bg:#f3f4f6;--card:#fff;--text:#1c2127;--muted:#5b646e;--line:#e2e5e9;--accent:#1f5f99;--accent-soft:#e7eff8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1115;--card:#161a20;--text:#e5e8ec;--muted:#98a1ab;--line:#262c34;--accent:#72aee6;--accent-soft:#1a2633;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:820px;margin:0 auto;padding:32px 16px 24px}
+.card,section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.profile{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;align-items:center}
+.avatar{grid-row:span 3;width:72px;height:72px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:30px;font-weight:600}
+h1{margin:0;font-size:28px;line-height:1.25;letter-spacing:1px}
+.headline{margin:0;font-size:16px;color:var(--accent);font-weight:600}
+.meta{margin:0;color:var(--muted);font-size:14px}
+nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;padding:3px 12px;border:1px solid var(--line);border-radius:999px}
+nav a:hover{color:var(--accent);border-color:var(--accent)}
+h2{margin:0 0 12px;font-size:18px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--accent)}
+.entry{padding:16px 0;border-top:1px solid var(--line)}
+h2+.entry{border-top:0;padding-top:0}
+.entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:4px}
+h3,h4{margin:0;line-height:1.5;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+h3{font-size:16px}
+h4{font-size:15px}
+.role{font-weight:400;color:var(--muted);font-size:14px}
+.tag{font-weight:500;font-size:12px;color:var(--accent);background:var(--accent-soft);padding:0 8px;border-radius:4px;line-height:20px}
+time{color:var(--muted);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+ul{margin:0;padding-left:18px}
+li{margin:4px 0}
+li::marker{color:var(--muted)}
+b{font-weight:600}
+section>ul li{margin:6px 0}
+.sub-label{margin:14px 0 2px;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.5px}
+.projects-sub{border-left:2px solid var(--line);padding-left:16px}
+.project{padding:10px 0}
+.project+.project{border-top:1px dashed var(--line)}
+footer{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font-size:13px;padding:4px 4px 0}
+footer button{font:inherit;color:var(--accent);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;cursor:pointer}
+/* linkedin 版式 */
+.li-top{padding:0;overflow:hidden}
+.li-banner{height:120px;background:linear-gradient(120deg,var(--accent-soft),var(--line))}
+.li-top-body{display:grid;grid-template-columns:1fr auto;gap:8px 32px;padding:0 28px 24px;align-items:start}
+.li-top .avatar{grid-row:auto;grid-column:1/-1;width:128px;height:128px;margin-top:-72px;border:4px solid var(--card);font-size:52px}
+.li-orgs{display:flex;flex-direction:column;gap:10px;font-size:14px;font-weight:600;padding-top:4px}
+.li-orgs>div{display:flex;align-items:center;gap:8px}
+.logo{flex:none;width:48px;height:48px;border-radius:6px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:700;font-size:20px}
+.logo.sm{width:28px;height:28px;border-radius:4px;font-size:13px}
+.logo.xs{width:20px;height:20px;border-radius:3px;font-size:11px}
+.li-item{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+h2+.li-item{border-top:0;padding-top:0}
+.li-body{flex:1;min-width:0}
+.li-body h3{display:block;font-size:16px}
+.li-sub{font-size:14px}
+.li-meta{font-size:13px;color:var(--muted);margin-bottom:6px;font-variant-numeric:tabular-nums}
+.li-assoc{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin:-2px 0 6px}
+.li-skills{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+.li-skills div{padding:9px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:14px}
+@media (max-width:600px){
+  main{padding:16px 12px}
+  .card,section{padding:18px 16px;border-radius:10px}
+  .li-top{padding:0}
+  .avatar{width:56px;height:56px;font-size:24px}
+  h1{font-size:24px}
+  .entry-head{flex-direction:column;gap:0}
+  .projects-sub{padding-left:12px}
+  body{font-size:14.5px}
+  .li-banner{height:84px}
+  .li-top-body{grid-template-columns:1fr;padding:0 16px 18px}
+  .li-top .avatar{width:96px;height:96px;margin-top:-52px;font-size:40px}
+  .logo{width:40px;height:40px;font-size:17px}
+  .li-item{gap:12px}
+  .li-skills{column-gap:16px}
+}
+@media print{
+  @page{size:A4;margin:12mm 14mm}
+  :root{--bg:#fff;--card:#fff;--text:#1c2127;--muted:#555;--line:#d9dde2;--accent:#1f4e79;--accent-soft:#e7eff8;color-scheme:light}
+  body{font-size:9.4pt;line-height:1.5}
+  main{max-width:none;padding:0}
+  .card,section{border:0;padding:0;margin-bottom:6pt}
+  .avatar,nav,footer button,.li-banner,.li-orgs,.logo{display:none}
+  .profile,.li-top-body{display:block;padding:0}
+  h1{font-size:20pt}
+  .headline{font-size:10.5pt}
+  h2{font-size:11.5pt;margin:0 0 4pt;break-after:avoid;border-bottom:1px solid var(--accent);padding-bottom:2pt}
+  h2::before{display:none}
+  h3{font-size:10.2pt}
+  h4{font-size:10pt}
+  .entry,.li-item{padding:4pt 0 2pt;border-top:0}
+  .li-meta{margin-bottom:1pt}
+  .entry-head{margin-bottom:1pt;break-after:avoid}
+  .sub-label{margin:4pt 0 0;font-size:9pt}
+  .projects-sub{padding-left:8pt}
+  .project,.li-project{break-inside:avoid;padding:3pt 0}
+  .project+.project{border-top:0}
+  .li-skills{display:block}
+  .li-skills div{display:inline;padding:0;border:0;font-weight:400;font-size:9.4pt}
+  .li-skills div:not(:last-child)::after{content:" · ";color:var(--muted)}
+  li,section>ul li{margin:1pt 0}
+  footer{padding:0;font-size:8pt}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="card li-top"><div class="li-banner"></div><div class="li-top-body"><div class="avatar" aria-hidden="true">桑</div><div><h1>桑耀辉</h1><p class="headline">Android 工程师 ｜ 性能优化 · 客户端架构</p><p class="meta">北京</p></div><div class="li-orgs"><div><div class="logo sm" aria-hidden="true">S</div><span>Shopee</span></div><div><div class="logo sm" aria-hidden="true">北</div><span>北京邮电大学</span></div></div></div></header>
+<section id="about"><h2>关于</h2><ul><li><b>性能优化有纵深</b>：先后做过手机系统、基础技术和业务首屏的性能优化，能从线上指标定位到 Framework、ART、渲染管线、网络库里的根因。</li><li><b>善于搭建性能体系</b>：建设过 MIUI 卡顿监控、字节 Flutter APM、Migoo 冷启动归因与 A/B 实验体系；最近一轮使 Android 大盘冷启动 p50 降低 42%。</li><li><b>有架构改造经验</b>：把独立 KMP App 改造成 Shopee 动态插件，设计双进程启动恢复架构，参与建设跨端动态化引擎。</li><li><b>用 AI 提效</b>：把 trace 归因、线上查数、构建发版做成团队共用的 AI skill。</li></ul></section><section id="experience"><h2>工作经历</h2><article class="li-item"><div class="logo" aria-hidden="true">S</div><div class="li-body"><h3>Android 工程师</h3><div class="li-sub">Shopee</div><div class="li-meta">2022.08 – 至今 · 4 年 5 个月</div><ul><li><b>Migoo 客户端（2026.06 – 至今）</b>：AI 对话产品，负责 Android 性能、启动稳定性和嵌入 Shopee App 的交付，并从零搭建 Electron 桌面端的自动更新。</li><li><b>Shopee App（2022.08 – 2026.05）</b>：负责冷启动、首页流畅度、核心页面 LCP / 白屏率优化，以及跨端动态化引擎 DRE 的 Android 侧建设。</li></ul></div></article><article class="li-item"><div class="logo" aria-hidden="true">字</div><div class="li-body"><h3>高级工程师</h3><div class="li-sub">字节跳动 · 架构部</div><div class="li-meta">2020.05 – 2022.08 · 2 年 4 个月</div><ul><li><b>TikTok / 抖音性能优化</b>：上线 AOT 编译、RenderThread 预创建、滑动期暂停 GC、Dex 压缩等 8 项以上方案；TikTok 启动累计 −210ms，Feed 滑动帧率 +2.7，Dex 体积 −15%。</li><li><b>Flutter APM 与引擎优化</b>：无侵入监控流畅度、Channel 调用和慢消息；优化头条广告页，FMP −400ms，滑动帧率 +2。</li><li><b>抖音锁监控</b>：主线程等锁超时后自动上报、聚合并报警，治理 10 余个锁问题，获 Spot Bonus。</li></ul></div></article><article class="li-item"><div class="logo" aria-hidden="true">小</div><div class="li-body"><h3>系统工程师</h3><div class="li-sub">小米 · 系统软件部</div><div class="li-meta">2017.05 – 2020.05 · 3 年 1 个月</div><ul><li>负责 MIUI 系统流畅度，保障 MI 8、MI 9 上市；独立开发基于 Looper 的卡顿监控，用于全部机型。</li><li>负责进程冻结功能 Framework 层的架构设计和开发，监听 Input / Binder 及时唤醒，避免 ANR；App 启动速度提升 4%。</li></ul></div></article></section><section id="education"><h2>教育经历</h2><article class="li-item"><div class="logo" aria-hidden="true">北</div><div class="li-body"><h3>北京邮电大学</h3><div class="li-sub">硕士（211），电子科学与技术</div><div class="li-meta">2014 – 2017</div></div></article><article class="li-item"><div class="logo" aria-hidden="true">石</div><div class="li-body"><h3>石家庄铁道大学</h3><div class="li-sub">本科，电子信息工程</div><div class="li-meta">2010 – 2014</div></div></article></section><section id="skills"><h2>技能</h2><div class="li-skills"><div>Perfetto</div><div>btrace</div><div>simpleperf</div><div>Frida</div><div>方法插桩</div><div>Baseline Profile</div><div>R8 / dex2oat</div><div>渲染与线程调度</div><div>插件化</div><div>Dynamic Feature</div><div>KMP</div><div>Gradle / AGP</div><div>APM</div><div>A/B 实验</div><div>Presto SQL</div><div>Kotlin</div><div>Java</div><div>Compose</div><div>协程 / Flow</div><div>C++</div><div>Flutter</div><div>React Native</div><div>Electron</div></div></section><section id="projects"><h2>项目</h2><article class="li-item li-project"><div class="li-body"><h3>Migoo Android 冷启动与网络优化</h3><div class="li-meta">2026.08 – 2026.10 · 主导</div><div class="li-assoc"><div class="logo xs" aria-hidden="true">S</div>关联：Shopee</div><ul><li><b>归因与实验体系</b>：从零搭建方法插桩、AI trace 归因、可回滚的远端 A/B 开关和线上监控，并把 trace 归因扩展到 iOS。</li><li><b>主线程与线程治理</b>：定位 Compose LazyColumn 滚动锚定误判，把启动后 620ms 的主线程卡顿降到 20ms；延后安全 SDK 初始化，真机冷启动 −28%；收敛线程池，协程线程 21 → 14，OkHttp 线程 26 → 19。</li><li><b>编译优化</b>：接入 Baseline Profile，真机冷启动 −32.5%；用对照实验查明 Startup Profile 的收益来自 R8 类合并，纠正了「来自 Dex 重排」的判断。</li><li><b>网络优化</b>：设计 HTTP/2 首连门控，首连阶段限制单 host 并发，连接就绪后放开，握手超时则对冲；真机首屏请求完成时间 −31%。</li><li><b>结果</b>：A/B 实验冷启动 p50 −26.3%、p90 −30.8%；10 项优化上线后，Android 大盘冷启动 p50 −42%。</li></ul></div></article><article class="li-item li-project"><div class="li-body"><h3>Migoo 插件化：嵌入 Shopee App</h3><div class="li-meta">2026.06 – 2026.09 · 负责 Android 侧</div><div class="li-assoc"><div class="logo xs" aria-hidden="true">S</div>关联：Shopee</div><ul><li><b>架构改造</b>：把基于 AGP 9、KMP、Compose 的独立 App 改造成按需加载的 Dynamic Feature 插件，宿主仍在 AGP 7；推动宿主升级 AGP / Kotlin，同时在插件侧 shade 冲突库，避免交付依赖单一路线。</li><li><b>发布链路</b>：宿主无法解析 KMP 模块，官方也没有方案，为此自研发布脚本并加入依赖泄漏卡点，去掉了宿主侧的 3 个兼容补丁。</li><li><b>疑难崩溃</b>：定位线上偶现的资源丢失崩溃，根因是宿主初始化 WebView 后系统重建 ResourcesImpl，丢掉了插件资源路径；用三层防护覆盖全部 18 个 Activity，并加单测防止回归。</li><li><b>结果</b>：转岗一个月内完成首版交付，为 Migoo 打通 Shopee App 流量入口。</li></ul></div></article><article class="li-item li-project"><div class="li-body"><h3>Migoo 启动自愈与稳定性</h3><div class="li-meta">2026.07 – 2026.09 · 负责 Android 侧</div><div class="li-assoc"><div class="logo xs" aria-hidden="true">S</div>关联：Shopee</div><ul><li><b>双进程恢复架构</b>：主进程只记录和判定崩溃，连续 3 次启动崩溃后拉起独立恢复进程，用户可继续使用、更新或重置数据；开关和阈值可远端配置，已在线上真实崩溃中生效。</li><li><b>崩溃可定位</b>：合并未完成启动、Crashlytics、ApplicationExitInfo 等信号，覆盖 JVM 和 Native 崩溃；反编译 Crashlytics 插件，发现 NDK 符号一直没有上传，补齐后 Native 崩溃可符号化。</li></ul></div></article><article class="li-item li-project"><div class="li-body"><h3>Shopee 首页首帧 Snapshot 优化</h3><div class="li-meta">2025.12 – 2026.05 · 主导</div><div class="li-assoc"><div class="logo xs" aria-hidden="true">S</div>关联：Shopee</div><ul><li><b>方案设计</b>：冷启动先展示可曝光、可点击的卡片截图，真实首页在后台加载后无缝切换；截图与数据不一致时，自动降级到缓存渲染。</li><li><b>正确性与归因</b>：处理白图、登录态切换、营销过期等场景；从视图树提取曝光和点击数据，保持业务口径不变，并建立组件级的命中率和失败原因监控。</li><li><b>结果</b>：多轮线上 A/B 冷启动降低约 10% – 20%，核心卡片渲染耗时降低 73% – 97%。</li></ul></div></article><article class="li-item li-project"><div class="li-body"><h3>Shopee 跨端引擎 DRE 与核心页面性能</h3><div class="li-meta">2024.01 – 2025.12</div><div class="li-assoc"><div class="logo xs" aria-hidden="true">S</div>关联：Shopee</div><ul><li><b>引擎架构</b>：作为 Android 负责人，设计跨模块通信和 JS Context 共享（内存 −10MB）；负责 SDK 结构重构，22 个库合并为 6 个，升级耗时从 2 小时降到 5 分钟。</li><li><b>页面迁移与优化</b>：把「我的」页从 React Native 迁移到 DRE，LCP −200ms；推进模板 AOT 和增量渲染，LCP 再降 70ms 和 80ms，均已全量。</li><li><b>渲染调度</b>：定位首帧阻塞来自数据绑定的线程竞争和 FIFO 排队，改为双线程加关键模板优先；A/B 实验「我的」页 LCP −60ms，搜索前置页 LCP −50ms、白屏率 −0.37pp。</li><li><b>白屏治理</b>：拆解出白屏主因是 JS 包解析和执行，而不是原生渲染，推动模板预加载和 JS 前移，搜索前置页白屏率再降 0.15pp。</li></ul></div></article><article class="li-item li-project"><div class="li-body"><h3>Shopee 启动与流畅度优化</h3><div class="li-meta">2023.10 – 2025.09</div><div class="li-assoc"><div class="logo xs" aria-hidden="true">S</div>关联：Shopee</div><ul><li><b>Baseline Profile 修复</b>：发现它在 Android 12 以上一直未生效，根因是 AGP 版本过低、缺少 profile 元数据；升级构建链路后覆盖 Android 8.1 – 15，发版头 3 天的冷启动均值降低 20%。</li><li><b>首页流畅度</b>：5 项优化全量，滑动流畅度 +4.7%；消除 DRE 商品卡片的 drawLayer 瓶颈，流畅度 +5.3%；拍平布局，商品卡片 ViewGroup 从 55 个减到 26 个。</li></ul></div></article></section>
+<footer><span>更新于 2026.12</span><button type="button" onclick="window.print()">打印 / 保存 PDF</button></footer>
+</main>
+</body>
+</html>
